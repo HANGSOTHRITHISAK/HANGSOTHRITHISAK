@@ -26,7 +26,7 @@ I listen to a lot of Coldplay and Nine Inch Nails. I also have a soft spot for f
 
 **[When should a coding agent trust its tests?](https://github.com/HANGSOTHRITHISAK/itm360-agent-feedback-robustness)**
 
-Qwen2.5-Coder passed 16 of 20 HumanEval+ tasks with clean feedback and 16 with some test reports deliberately corrupted. Reviewing its own code without test feedback fixed one solution and broke another.
+I gave Qwen2.5-Coder one chance to revise each of 20 HumanEval+ solutions. With accurate test reports or deliberately corrupted ones, it passed 16 tasks either way. The most interesting change came when it reviewed its code without seeing any test results. It fixed one solution and broke another.
 
 <br clear="all">
 
@@ -37,7 +37,7 @@ Qwen2.5-Coder passed 16 of 20 HumanEval+ tasks with clean feedback and 16 with s
 
 **[Does data selection pay for itself?](https://github.com/HANGSOTHRITHISAK/itm390-resource-aware-data-selection)**
 
-Across nine LoRA runs on a 6 GB laptop GPU, MiniLM selection and random sampling produced similar mean GSM8K accuracy (56.96% vs. 56.84%). MiniLM took an extra 6.6 minutes per run.
+With room for roughly 2,500 training examples out of 50,000 candidates, I tested how much it mattered which ones I picked. Across nine LoRA runs on a 6 GB laptop GPU, MiniLM selection barely edged out random sampling on GSM8K (56.96% vs. 56.84% mean accuracy) and cost an extra 6.6 minutes per run.
 
 <br clear="all">
 
@@ -48,7 +48,7 @@ Across nine LoRA runs on a 6 GB laptop GPU, MiniLM selection and random sampling
 
 **[Does a TB classifier generalize across hospitals?](https://github.com/HANGSOTHRITHISAK/tb-cross-dataset-generalization-final)**
 
-We tested the same DenseNet-121 model and decision threshold on three chest X-ray datasets. Binary accuracy dropped from 97.25% on TBX11K to 66.77% on Shenzhen and 66.67% on Montgomery.
+Our DenseNet-121 model reached 97.25% accuracy detecting tuberculosis in chest X-rays from TBX11K. When we kept the model and decision threshold fixed, accuracy fell to 66.77% on Shenzhen and 66.67% on Montgomery. Could the model still rank images by TB risk even when the original cutoff stopped working as well?
 
 <br clear="all">
 
