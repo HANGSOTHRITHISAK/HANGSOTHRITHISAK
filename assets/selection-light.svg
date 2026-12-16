@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 110" width="180" height="110" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="25" cy="23" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="25" cy="39" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="25" cy="55" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<g class="pick" style="animation-delay:0.0s"><circle cx="25" cy="71" r="6.3" stroke="#926022" fill="#ffffff" stroke-width="1.4"/></g>
+<circle cx="25" cy="71" r="2.1" stroke="#926022" fill="#926022" stroke-width="1.4"/>
+<circle cx="25" cy="87" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="41" cy="23" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="41" cy="39" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="41" cy="55" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="41" cy="71" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="41" cy="87" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="57" cy="23" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<g class="pick" style="animation-delay:0.34s"><circle cx="57" cy="39" r="6.3" stroke="#926022" fill="#ffffff" stroke-width="1.4"/></g>
+<circle cx="57" cy="39" r="2.1" stroke="#926022" fill="#926022" stroke-width="1.4"/>
+<circle cx="57" cy="55" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="57" cy="71" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="57" cy="87" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="73" cy="23" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="73" cy="39" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="73" cy="55" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="73" cy="71" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="73" cy="87" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="89" cy="23" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="89" cy="39" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="89" cy="55" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="89" cy="71" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<g class="pick" style="animation-delay:0.68s"><circle cx="89" cy="87" r="6.3" stroke="#926022" fill="#ffffff" stroke-width="1.4"/></g>
+<circle cx="89" cy="87" r="2.1" stroke="#926022" fill="#926022" stroke-width="1.4"/>
+<g class="pick" style="animation-delay:1.02s"><circle cx="105" cy="23" r="6.3" stroke="#926022" fill="#ffffff" stroke-width="1.4"/></g>
+<circle cx="105" cy="23" r="2.1" stroke="#926022" fill="#926022" stroke-width="1.4"/>
+<circle cx="105" cy="39" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="105" cy="55" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="105" cy="71" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="105" cy="87" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="121" cy="23" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="121" cy="39" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<g class="pick" style="animation-delay:1.36s"><circle cx="121" cy="55" r="6.3" stroke="#926022" fill="#ffffff" stroke-width="1.4"/></g>
+<circle cx="121" cy="55" r="2.1" stroke="#926022" fill="#926022" stroke-width="1.4"/>
+<circle cx="121" cy="71" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="121" cy="87" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="137" cy="23" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="137" cy="39" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="137" cy="55" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="137" cy="71" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="137" cy="87" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="153" cy="23" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="153" cy="39" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<circle cx="153" cy="55" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<g class="pick" style="animation-delay:1.7000000000000002s"><circle cx="153" cy="71" r="6.3" stroke="#926022" fill="#ffffff" stroke-width="1.4"/></g>
+<circle cx="153" cy="71" r="2.1" stroke="#926022" fill="#926022" stroke-width="1.4"/>
+<circle cx="153" cy="87" r="1.6" stroke="#506073" fill="#506073" stroke-width="1.4"/>
+<style>@media (prefers-reduced-motion:no-preference){
+        @keyframes pick {0%,15%,100% {opacity:.19} 24%,76% {opacity:1}}
+        .pick {animation:pick 8s ease-in-out infinite}
+        }</style></svg>

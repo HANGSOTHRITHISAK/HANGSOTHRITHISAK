@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 110" width="180" height="110" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<polyline points="22.00,55.00 51.00,55.00 77.00,24.00 116.00,24.00 141.00,55.00 162.00,55.00" stroke="#926022" stroke-width="1.7" opacity="1" stroke-dasharray="none"/>
+<polyline points="51.00,55.00 77.00,86.00 116.00,86.00 141.00,55.00" stroke="#506073" stroke-width="1.45" opacity="1" stroke-dasharray="3 4"/>
+<circle cx="22" cy="55" r="4.6" stroke="#926022" fill="#926022" stroke-width="1.4"/>
+<circle cx="51" cy="55" r="4.6" stroke="#926022" fill="#ffffff" stroke-width="1.4"/>
+<circle cx="77" cy="24" r="4.6" stroke="#926022" fill="#ffffff" stroke-width="1.4"/>
+<circle cx="116" cy="24" r="4.6" stroke="#926022" fill="#ffffff" stroke-width="1.4"/>
+<circle cx="141" cy="55" r="4.6" stroke="#926022" fill="#ffffff" stroke-width="1.4"/>
+<circle cx="162" cy="55" r="4.6" stroke="#926022" fill="#926022" stroke-width="1.4"/>
+<circle cx="77" cy="86" r="4.6" stroke="#506073" fill="#ffffff" stroke-width="1.4"/>
+<polyline points="111.00,91.00 121.00,81.00" stroke="#1b2027" stroke-width="1.8" opacity="1" stroke-dasharray="none"/>
+<polyline points="111.00,81.00 121.00,91.00" stroke="#1b2027" stroke-width="1.8" opacity="1" stroke-dasharray="none"/>
+<g class="signal" opacity="0"><circle r="9" fill="#926022" opacity=".28"/><circle r="3.2" fill="#1b2027"/></g><g class="signal bad" opacity="0"><circle r="9" fill="#926022" opacity=".28"/><circle r="3.2" fill="#1b2027"/></g><style>@media (prefers-reduced-motion:no-preference){
+        @keyframes clean {
+          0%,8% {transform:translate(22px,55px);opacity:0}
+          11% {opacity:1}
+          19% {transform:translate(51px,55px)}
+          34% {transform:translate(77px,24px)}
+          50% {transform:translate(116px,24px)}
+          65% {transform:translate(141px,55px)}
+          73% {transform:translate(162px,55px);opacity:1}
+          79%,100% {transform:translate(162px,55px);opacity:0}
+        }
+        @keyframes mixed {
+          0%,19% {transform:translate(51px,55px);opacity:0}
+          22% {opacity:1}
+          34% {transform:translate(77px,86px)}
+          49% {transform:translate(116px,86px);opacity:1}
+          53%,100% {transform:translate(116px,86px);opacity:0}
+        }
+        .signal{animation:clean 7.5s linear infinite}.bad{animation-name:mixed}
+        }</style></svg>

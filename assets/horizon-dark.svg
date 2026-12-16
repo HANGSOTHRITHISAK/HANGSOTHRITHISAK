@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 54" width="1000" height="54">
+    <style>@media (prefers-reduced-motion:no-preference){
+    @keyframes glow{0%,100%{opacity:.5}50%{opacity:1}}
+    .glow{animation:glow 7.5s ease-in-out infinite}}</style>
+    <defs>
+    <linearGradient id="fade" gradientUnits="userSpaceOnUse" x1="40" x2="960"><stop stop-color="#dbb878" stop-opacity="0"/><stop offset=".5" stop-color="#dbb878"/><stop offset="1" stop-color="#dbb878" stop-opacity="0"/></linearGradient>
+    </defs>
+    <path d="M40 27H441M559 27H960" stroke="url(#fade)" stroke-width="1.15"/>
+    <g fill="#dbb878"><circle cx="453" cy="27" r="1.7"/><circle cx="547" cy="27" r="1.7"/>
+    <path d="M470 23l4 4-4 4-4-4zM530 23l4 4-4 4-4-4z"/>
+    <path class="glow" d="M500 7Q502 25 516 27Q502 29 500 47Q498 29 484 27Q498 25 500 7"/></g>
+    </svg>

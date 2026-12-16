@@ -1,64 +1,72 @@
-<a href="assets/hero-static-desktop-dark.svg#gh-dark-mode-only">
+<a href="scripts/ORBIT.md" title="How the figure-eight orbit works">
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/hero-static-narrow-dark.svg" width="320" height="104">
-  <img alt="Feedback. Data. Compute." src="assets/hero-static-desktop-dark.svg#gh-dark-mode-only" width="800" height="104">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/orbit-dark.svg">
+  <img src="assets/orbit-light.svg" width="100%" alt="HANG Sothrithisak · Phnom Penh, Cambodia · Read about the figure-eight orbit">
 </picture>
 </a>
 
-<a href="assets/hero-static-desktop-light.svg#gh-light-mode-only">
+## About me
+
+Hi, I’m **Sothrithisak**. I study artificial intelligence at the **American University of Phnom Penh**.
+
+I'm interested in machine learning and mathematics. I've also spent an unreasonable amount of time listening to Brian Cox talk about cosmology, quantum entanglement, and the nature of spacetime.
+
+Outside of academia, I enjoy reading science fiction, watching films, and writing stories of my own. One of them, *The Traveler*, is where my interests in storytelling and cosmology meet.
+
+I listen to a lot of Coldplay and Nine Inch Nails. I also have a soft spot for film scores, particularly those by Hans Zimmer and John Powell.
+
+[LinkedIn](https://www.linkedin.com/in/sothrithisak-hang-06077331a/) · [Repositories](https://github.com/HANGSOTHRITHISAK?tab=repositories)
+
+## What I've been working on
+
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/hero-static-narrow-light.svg" width="320" height="104">
-  <img alt="Feedback. Data. Compute." src="assets/hero-static-desktop-light.svg#gh-light-mode-only" width="800" height="104">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/feedback-dark.svg">
+  <img align="right" width="19%" src="assets/feedback-light.svg" alt="">
 </picture>
-</a>
 
-# HANG Sothrithisak
+**[When should a coding agent trust its tests?](https://github.com/HANGSOTHRITHISAK/itm360-agent-feedback-robustness)**
 
-**AI undergraduate · Reliable ML, generalization & efficient learning**
+Qwen2.5-Coder passed 16 of 20 HumanEval+ tasks with clean feedback and 16 with some test reports deliberately corrupted. Reviewing its own code without test feedback fixed one solution and broke another.
 
-I study Artificial Intelligence at the American University of Phnom Penh (AUPP). My current research asks how models behave when feedback is unreliable, data sources change, or compute is limited.
+<br clear="all">
 
-## Current research
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/selection-dark.svg">
+  <img align="right" width="19%" src="assets/selection-light.svg" alt="">
+</picture>
 
-Three ongoing undergraduate projects. The methods below are planned studies, not completed findings.
+**[Does data selection pay for itself?](https://github.com/HANGSOTHRITHISAK/itm390-resource-aware-data-selection)**
 
-### 01 / When should a coding agent trust its feedback?
+Across nine LoRA runs on a 6 GB laptop GPU, MiniLM selection and random sampling produced similar mean GSM8K accuracy (56.96% vs. 56.84%). MiniLM took an extra 6.6 minutes per run.
 
-**Robustness of Language-Model Agents to Imperfect External Feedback**
+<br clear="all">
 
-Compare code generation and repair under self-reflection, clean feedback, corrupted feedback, and trust-aware checking against a one-shot baseline. The study will examine useful repairs alongside harmful revisions of initially correct code.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/transfer-dark.svg">
+  <img align="right" width="19%" src="assets/transfer-light.svg" alt="">
+</picture>
 
-**Design:** Qwen2.5-Coder-1.5B-Instruct · HumanEval+ / EvalPlus · matched feedback conditions  
-**Stage:** Execution infrastructure implemented; experimental pipeline and pilot pending. No research results yet. Solo project; repository private.
+**[Does a TB classifier generalize across hospitals?](https://github.com/HANGSOTHRITHISAK/tb-cross-dataset-generalization-final)**
 
-<!-- Add a verified public repository link only after a separately approved release. -->
+We tested the same DenseNet-121 model and decision threshold on three chest X-ray datasets. Binary accuracy dropped from 97.25% on TBX11K to 66.77% on Shenzhen and 66.67% on Montgomery.
 
-### 02 / Does better data selection repay its own cost?
+<br clear="all">
 
-**Compute-Constrained Data Selection for Small-Model PEFT**
+## Tools & technologies
 
-Compare random selection, embedding-based coverage, and RDS+ for small-model fine-tuning. Count selection overhead alongside training to assess whether better-selected data is worth its total cost.
+**Languages**
 
-**Design:** Qwen3-0.6B-Base · QLoRA planned, subject to pilot feasibility · fixed token budgets  
-**Stage:** Research design; implementation and hardware pilot pending. Four-person team project; repository identity unconfirmed.
+<img src="assets/icons/python.svg" width="19" height="19" align="center" alt="">&nbsp;Python &nbsp; <img src="assets/icons/java.svg" width="19" height="19" align="center" alt="">&nbsp;Java &nbsp; <img src="assets/icons/javascript.svg" width="19" height="19" align="center" alt="">&nbsp;JavaScript &nbsp; <img src="assets/icons/sqlite.svg" width="19" height="19" align="center" alt="">&nbsp;SQL
 
-<!-- Repository identity is unconfirmed. Add a link only after verification, team agreement, and separately approved release. -->
+**Machine learning & data**
 
-### 03 / What changes when the test data comes from elsewhere?
+<img src="assets/icons/pytorch.svg" width="19" height="19" align="center" alt="">&nbsp;PyTorch &nbsp; <img src="assets/icons/huggingface.svg" width="19" height="19" align="center" alt="">&nbsp;Transformers &nbsp; <img src="assets/icons/scikitlearn.svg" width="19" height="19" align="center" alt="">&nbsp;scikit-learn &nbsp; <img src="assets/icons/numpy.svg" width="19" height="19" align="center" alt="">&nbsp;NumPy &nbsp; <img src="assets/icons/pandas.svg" width="19" height="19" align="center" alt="">&nbsp;pandas
 
-**Cross-Dataset Generalization of Deep Learning for Tuberculosis Classification in Chest X-Rays**
+**Development**
 
-Develop a DenseNet-121 baseline on TBX11K, then evaluate on Shenzhen and Montgomery without using those external datasets for model selection. The planned evaluation maps the internal three-class task to TB versus non-TB.
+<img src="assets/icons/git.svg" width="19" height="19" align="center" alt="">&nbsp;Git &nbsp; <img src="assets/icons/docker.svg" width="19" height="19" align="center" alt="">&nbsp;Docker &nbsp; <img src="assets/icons/jupyter.svg" width="19" height="19" align="center" alt="">&nbsp;Jupyter &nbsp; <img src="assets/icons/linux.svg" width="19" height="19" align="center" alt="">&nbsp;Linux
 
-**Design:** Dataset provenance · duplicate auditing · frozen external evaluation  
-**Stage:** Experimental design and dataset audit. Two-person team project; retrospective research, not a clinical tool.
-
-[Repository →](https://github.com/HANGSOTHRITHISAK/tb-cross-dataset-generalization)
-
-## Research direction
-
-My interests connect reliable intelligent systems, generalization under dataset shift, and learning under resource constraints, with a growing interest in the mathematical and algorithmic methods behind these problems.
-
-My research workflow uses Python, PyTorch, Git, and documented experiment configurations; Docker supports the code-execution runner. Transformers and PEFT are part of the planned language-model studies.
-
-<!-- Future contact: add only a deliberately chosen public email address or a verified LinkedIn/personal website URL. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/horizon-dark.svg">
+  <img src="assets/horizon-light.svg" width="100%" alt="">
+</picture>
