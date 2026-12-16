@@ -11,7 +11,7 @@ Hi, I’m **Sothrithisak**. I study artificial intelligence at the **American Un
 
 I'm interested in machine learning and mathematics. I've also spent an unreasonable amount of time listening to Brian Cox talk about cosmology, quantum entanglement, and the nature of spacetime.
 
-Outside of academia, I enjoy reading science fiction, watching films, and writing stories of my own. One of them, *The Traveler*, is where my interests in storytelling and cosmology meet.
+Outside of academia, I enjoy reading science fiction, watching films, and writing stories of my own. Some of that curiosity has found its way into *The Traveler*, a science fiction story I’m writing.
 
 I listen to a lot of Coldplay and Nine Inch Nails. I also have a soft spot for film scores, particularly those by Hans Zimmer and John Powell.
 
